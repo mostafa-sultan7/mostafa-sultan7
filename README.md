@@ -1,112 +1,139 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24&height=220&section=header&text=Mostafa%20Sultan&fontSize=52&fontAlignY=32&desc=React%20Native%20%7C%20Mobile%20Engineer%20%7C%20Fintech&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="header" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:00C6FF,100:0072FF&height=90&section=header&fontSize=0" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=800&color=7C3AED&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=90&lines=React+Native+Mobile+Developer;Production+apps+for+iOS+%26+Android;Fintech+%E2%80%A2+Banking+%E2%80%A2+Trading" alt="typing" />
+<a href="https://github.com/mostafa-sultan7">
+  <img align="right" src="assets/me.jpg" width="280" alt="Mostafa Sultan" />
+</a>
+
+### `whoami`
+
+# Mostafa Sultan
+**React Native engineer · Cairo**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=00C6FF&vCenter=true&repeat=true&width=520&height=50&lines=%3E+shipping+iOS+%26+Android+apps;%3E+fintech+%2F+banking+%2F+trading;%3E+TypeScript+%C2%B7+RN+%C2%B7+REST" alt="typing" />
+
+<br/>
+
+<p>
+  <a href="mailto:mostafasultandev@gmail.com"><img src="https://img.shields.io/badge/mail-00C6FF?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/mostafa-sultan/"><img src="https://img.shields.io/badge/linkedin-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://devss.netlify.app/"><img src="https://img.shields.io/badge/site-111827?style=flat-square&logo=safari&logoColor=00C6FF" /></a>
+  <a href="https://play.google.com/store/apps/developer?id=neotek"><img src="https://img.shields.io/badge/play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a>
+  <a href="https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546"><img src="https://img.shields.io/badge/app%20store-0D96F6?style=flat-square&logo=apple&logoColor=white" /></a>
+  <a href="https://www.npmjs.com/~mostafa-sultan"><img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" /></a>
+  <a href="https://www.youtube.com/@mostafa-sultan7"><img src="https://img.shields.io/badge/yt-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a>
+  <a href="https://stackoverflow.com/users/13516633/mostafa-soltan"><img src="https://img.shields.io/badge/so-F58025?style=flat-square&logo=stackoverflow&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mostafa-sultan7&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="views" />
-  <img src="https://img.shields.io/badge/Cairo-Egypt-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location" />
-  <img src="https://img.shields.io/badge/Open%20to%20work-React%20Native-22c55e?style=for-the-badge&logo=react&logoColor=white" alt="open" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=mostafa-sultan7&style=flat-square&color=0072FF" />
 
-<p align="center">
-  <a href="mailto:mostafasultandev@gmail.com"><img src="https://img.shields.io/badge/Email-mostafasultandev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-  <a href="https://www.linkedin.com/in/mostafa-sultan/"><img src="https://img.shields.io/badge/LinkedIn-Mostafa%20Sultan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-  <a href="https://github.com/mostafa-sultan7"><img src="https://img.shields.io/badge/GitHub-mostafa--sultan7-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
-</p>
-
-<p align="center">
-  <a href="https://devss.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-devss.netlify.app-6366f1?style=for-the-badge&logo=netlify&logoColor=white" alt="portfolio" /></a>
-  <a href="https://play.google.com/store/apps/developer?id=neotek"><img src="https://img.shields.io/badge/Google%20Play-Apps-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="play" /></a>
-  <a href="https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546"><img src="https://img.shields.io/badge/App%20Store-Apps-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="appstore" /></a>
-  <a href="https://www.npmjs.com/~mostafa-sultan"><img src="https://img.shields.io/badge/NPM-Packages-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
-  <a href="https://stackoverflow.com/users/13516633/mostafa-soltan"><img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="so" /></a>
-  <a href="https://www.youtube.com/@mostafa-sultan7"><img src="https://img.shields.io/badge/YouTube-@mostafa--sultan7-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="yt" /></a>
-</p>
+<br clear="right" />
 
 ---
 
-### About me
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I build **production React Native apps** for iOS and Android — fintech, banking, trading, and eCommerce.
+### now
 
-- Shipped secure banking software for **Al-Rajhi Bank** (Qaema SDK)
-- Comfortable across **TypeScript, REST APIs, Redux / Zustand**, and store releases
-- Work in Agile teams with designers, backend, and product
-- 1st place graduation project: **Alzheimer AI Assistant**
-
----
-
-### Skills
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,redux,nodejs,express,mongodb,firebase,git,androidstudio,apple,figma,vscode&theme=dark" alt="skills" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-</p>
-
----
-
-### Featured work
-
-| Project | What it is | Links |
-| :--- | :--- | :--- |
-| **Qaema** | Enterprise accounting & banking SDK for Al-Rajhi Bank — biometrics, notifications, Crashlytics | [Play](https://play.google.com/store/apps/developer?id=neotek) · [App Store](https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546) |
-| **Back Office** | Trading dashboards in React + React Native for a stock-exchange platform | [GitHub](https://github.com/mostafa-sultan7) |
-| **FastGo** | EV charging discovery & booking on iOS and Android | Stores |
-| **Portfolio** | Personal site with motion UI | [Live](https://devss.netlify.app/) · [Code](https://github.com/mostafa-sultan7/portfolio) |
-| **Devs** | Community / developer platform | [Code](https://github.com/mostafa-sultan7/Devs) |
-| **Slums** | Product work on GitHub | [Code](https://github.com/mostafa-sultan7/slums) |
-
----
-
-### Experience snapshot
-
-```text
-Siwasys (Think Tech)     2025 → now     Trading / stock-exchange · React + RN
-Ejada / Qaema            2024 → 2025    Al-Rajhi Bank SDK · biometrics · Firebase
-Tjaara                   2024           eCommerce themes from a shared RN base
-Freelance                2024 → 2025    FastGo, Tech Village, Dracode
-Finitic                  2022           Forex platform · React / Node
+```diff
++ Siwasys / Think Tech
+  trading dashboards
+  React + React Native
 ```
 
+Shipped **Qaema** for **Al-Rajhi Bank**:  
+biometrics, sync, Crashlytics, store releases.
+
+1st place CS grad project — Alzheimer AI.
+
+</td>
+<td width="50%" valign="top">
+
+### stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,redux,nodejs,firebase,mongodb,git,apple,androidstudio&theme=dark&perline=5" />
+</p>
+
+`RN` `TypeScript` `Redux Toolkit`  
+`Zustand` `REST` `Firebase` `Node`
+
+</td>
+</tr>
+</table>
+
 ---
 
-### GitHub pulse
+### selected builds
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mostafa-sultan7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=38bdf8&text_color=c9d1d9" alt="stats" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=mostafa-sultan7&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=38bdf8&currStreakLabel=a78bfa" alt="streak" />
-</p>
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafa-sultan7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="languages" />
-</p>
+**Qaema**  
+Banking SDK · Al-Rajhi  
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mostafa-sultan7&theme=tokyo-night&hide_border=true&area=true" alt="activity" />
-</p>
+[Play](https://play.google.com/store/apps/developer?id=neotek) · [App Store](https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546)
+
+</td>
+<td width="33%" valign="top">
+
+**Back Office**  
+Stock trading ops  
+
+[GitHub](https://github.com/mostafa-sultan7)
+
+</td>
+<td width="33%" valign="top">
+
+**FastGo**  
+EV charging app  
+
+iOS + Android
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Portfolio**  
+[live ↗](https://devss.netlify.app/)  
+[code](https://github.com/mostafa-sultan7/portfolio)
+
+</td>
+<td valign="top">
+
+**Devs**  
+[code](https://github.com/mostafa-sultan7/Devs)
+
+</td>
+<td valign="top">
+
+**Slums**  
+[code](https://github.com/mostafa-sultan7/slums)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### Let’s build
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mostafa-sultan7&show_icons=true&theme=transparent&hide_border=true&title_color=00C6FF&icon_color=00C6FF&text_color=8b9cb3&ring_color=0072FF" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mostafa-sultan7&layout=compact&theme=transparent&hide_border=true&title_color=00C6FF&text_color=8b9cb3" height="160" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mostafa-sultan7&theme=transparent&hide_border=true&ring=00C6FF&fire=0072FF&currStreakLabel=00C6FF&sideLabels=8b9cb3&dates=8b9cb3&background=00000000" />
+</p>
+
+---
 
 <p align="center">
   <a href="mailto:mostafasultandev@gmail.com">
-    <img src="https://img.shields.io/badge/Let's%20talk-mostafasultandev@gmail.com-7c3aed?style=for-the-badge&logo=maildotru&logoColor=white" alt="mail" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=00C6FF&center=true&vCenter=true&width=480&lines=ping+me+%E2%86%92+mostafasultandev%40gmail.com" alt="cta" />
   </a>
 </p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0072FF,100:00C6FF&height=70&section=footer&reversal=true" width="100%" />
