@@ -1,32 +1,25 @@
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:00C6FF,100:0072FF&height=90&section=header&fontSize=0" width="100%" />
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=160&section=header&text=Mostafa%20Sultan&fontSize=42&fontAlignY=38&desc=React%20Native%20Engineer&descSize=16&descAlignY=64&animation=fadeIn" width="100%" alt="header" />
 
-<a href="https://github.com/mostafa-sultan7">
-  <img align="right" src="assets/me.jpg" width="280" alt="Mostafa Sultan" />
-</a>
+  <img src="assets/me.jpg" width="180" alt="Mostafa Sultan" />
 
-### `whoami`
+  <h3>Mobile apps for iOS & Android · Cairo</h3>
 
-# Mostafa Sultan
-**React Native engineer · Cairo**
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=800&color=00C6FF&center=true&vCenter=true&repeat=true&width=560&height=45&lines=React+Native+%C2%B7+TypeScript;Fintech+%26+Banking+apps;Google+Play+%26+App+Store" alt="typing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2200&pause=900&color=00C6FF&vCenter=true&repeat=true&width=520&height=50&lines=%3E+shipping+iOS+%26+Android+apps;%3E+fintech+%2F+banking+%2F+trading;%3E+TypeScript+%C2%B7+RN+%C2%B7+REST" alt="typing" />
+  <br/>
 
-<br/>
+  <a href="https://www.linkedin.com/in/mostafa-sultan/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="https://devss.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=netlify&logoColor=00C6FF" alt="site" /></a>
+  <a href="https://play.google.com/store/apps/developer?id=neotek"><img src="https://img.shields.io/badge/Google%20Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="play" /></a>
+  <a href="https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546"><img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white" alt="appstore" /></a>
+  <a href="https://www.npmjs.com/~mostafa-sultan"><img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /></a>
+  <a href="https://www.youtube.com/@mostafa-sultan7"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="yt" /></a>
+  <a href="https://stackoverflow.com/users/13516633/mostafa-soltan"><img src="https://img.shields.io/badge/StackOverflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="so" /></a>
 
-<p>
-  <a href="mailto:mostafasultandev@gmail.com"><img src="https://img.shields.io/badge/mail-00C6FF?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mostafa-sultan/"><img src="https://img.shields.io/badge/linkedin-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://devss.netlify.app/"><img src="https://img.shields.io/badge/site-111827?style=flat-square&logo=safari&logoColor=00C6FF" /></a>
-  <a href="https://play.google.com/store/apps/developer?id=neotek"><img src="https://img.shields.io/badge/play-34A853?style=flat-square&logo=googleplay&logoColor=white" /></a>
-  <a href="https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546"><img src="https://img.shields.io/badge/app%20store-0D96F6?style=flat-square&logo=apple&logoColor=white" /></a>
-  <a href="https://www.npmjs.com/~mostafa-sultan"><img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@mostafa-sultan7"><img src="https://img.shields.io/badge/yt-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a>
-  <a href="https://stackoverflow.com/users/13516633/mostafa-soltan"><img src="https://img.shields.io/badge/so-F58025?style=flat-square&logo=stackoverflow&logoColor=white" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=mostafa-sultan7&style=flat-square&color=0072FF" />
-
-<br clear="right" />
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=mostafa-sultan7&label=Profile%20views&color=0072FF&style=flat-square" alt="views" />
+</div>
 
 ---
 
@@ -38,7 +31,6 @@
 
 ```diff
 + Siwasys / Think Tech
-  trading dashboards
   React + React Native
 ```
 
@@ -69,49 +61,20 @@ biometrics, sync, Crashlytics, store releases.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **Qaema**  
-Banking SDK · Al-Rajhi  
+Banking SDK · Al-Rajhi Bank
 
 [Play](https://play.google.com/store/apps/developer?id=neotek) · [App Store](https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546)
 
 </td>
-<td width="33%" valign="top">
-
-**Back Office**  
-Stock trading ops  
-
-[GitHub](https://github.com/mostafa-sultan7)
-
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **FastGo**  
-EV charging app  
+EV charging on iOS & Android
 
-iOS + Android
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**Portfolio**  
-[live ↗](https://devss.netlify.app/)  
-[code](https://github.com/mostafa-sultan7/portfolio)
-
-</td>
-<td valign="top">
-
-**Devs**  
-[code](https://github.com/mostafa-sultan7/Devs)
-
-</td>
-<td valign="top">
-
-**Slums**  
-[code](https://github.com/mostafa-sultan7/slums)
+[Google Play](https://play.google.com/store/apps/details?id=tr.com.fastgo.app)
 
 </td>
 </tr>
@@ -128,12 +91,4 @@ iOS + Android
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mostafa-sultan7&theme=transparent&hide_border=true&ring=00C6FF&fire=0072FF&currStreakLabel=00C6FF&sideLabels=8b9cb3&dates=8b9cb3&background=00000000" />
 </p>
 
----
-
-<p align="center">
-  <a href="mailto:mostafasultandev@gmail.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=00C6FF&center=true&vCenter=true&width=480&lines=ping+me+%E2%86%92+mostafasultandev%40gmail.com" alt="cta" />
-  </a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0072FF,100:00C6FF&height=70&section=footer&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C6FF&height=100&section=footer" width="100%" />
