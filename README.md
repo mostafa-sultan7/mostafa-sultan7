@@ -64,7 +64,7 @@ biometrics, sync, Crashlytics, store releases.
 <td width="50%" valign="top">
 
 **Qaema**  
-Banking SDK · Al-Rajhi Bank
+Accounting SDK · Al-Rajhi Bank
 
 [Play](https://play.google.com/store/apps/developer?id=neotek) · [App Store](https://apps.apple.com/eg/developer/%D9%86%D9%8A%D9%88%D8%AA%D9%83/id1757371546)
 
